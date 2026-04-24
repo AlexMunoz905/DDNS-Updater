@@ -49,3 +49,4 @@ for record_name in "${!RECORDS[@]}"; do
   	https://api.pushover.net/1/messages.json
   fi
 done
+
