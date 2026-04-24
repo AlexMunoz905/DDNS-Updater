@@ -1,0 +1,8 @@
+CLOUDFLARE_API_TOKEN="Cloudflare API Token"
+CLOUDFLARE_ZONE_ID="Cloudflare Domain Zone ID"
+PUSHOVER_API_TOKEN="Pushover Application API Token"
+PUSHOVER_USER_TOKEN="Pushover User API Token"
+declare -A RECORDS=(
+  ["first.example.com"]="A record ID for first.example.com"
+  ["second.example.com"]="A record ID for second.example.com"
+)
